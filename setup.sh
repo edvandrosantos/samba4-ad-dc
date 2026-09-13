@@ -88,4 +88,4 @@ sed -i -E "s/^([[:space:]]*).*hostname.*/\1hostname: $HOSTNAME/" docker-compose.
 # ==============================
 # INICIADO O AD SAMBA
 # ==============================
-#docker compose up -d --build
+docker compose up -d --build
