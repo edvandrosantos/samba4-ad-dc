@@ -1,0 +1,17 @@
+env.sh
+.env
+
+# Dados persistentes do Samba
+samba_data/
+*.ldb
+
+# Logs
+*.log
+
+# Arquivos temporários
+*.tmp
+*.swp
+*~
+
+# Sistema
+.DS_Store
