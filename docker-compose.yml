@@ -2,7 +2,7 @@ services:
   samba-dc:
     build: .
     container_name: samba-ad-dc
-    hostname: srvfog
+    hostname: fedora
     network_mode: host
     privileged: true
 

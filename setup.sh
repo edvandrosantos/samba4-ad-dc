@@ -80,6 +80,12 @@ whiptail \
     8 50
 
 # ==============================
+# AJUSTANDO O HOSTNAME
+# ==============================
+sed -i -E "s/^([[:space:]]*).*hostname.*/\1hostname: $HOSTNAME/" docker-compose.yml
+
+
+# ==============================
 # INICIADO O AD SAMBA
 # ==============================
-docker compose up -d --build
+#docker compose up -d --build
